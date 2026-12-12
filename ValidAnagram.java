@@ -7,7 +7,7 @@ public class ValidAnagram {
         if (s.length() != t.length()) {
             return false;
         }
-        
+
         char[] txt1 = s.toCharArray();
         char[] txt2 = t.toCharArray();
 
@@ -33,3 +33,7 @@ public class ValidAnagram {
         sc.close();
     }
 }
+
+
+
+
