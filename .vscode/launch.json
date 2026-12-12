@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "LongestSubstringWithoutRepeatingCharacters",
+            "request": "launch",
+            "mainClass": "LongestSubstringWithoutRepeatingCharacters",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "Isomorphic",
             "request": "launch",
             "mainClass": "Isomorphic",
