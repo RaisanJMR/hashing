@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MinimumWindowSubstring",
+            "request": "launch",
+            "mainClass": "MinimumWindowSubstring",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "LongestSubstringWithoutRepeatingCharacters",
             "request": "launch",
             "mainClass": "LongestSubstringWithoutRepeatingCharacters",
