@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "longestCommonPrefix",
+            "request": "launch",
+            "mainClass": "longestCommonPrefix",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "MergeAlternately",
             "request": "launch",
             "mainClass": "MergeAlternately",

@@ -35,18 +35,18 @@ public class longestCommonPrefix {
                 "Longest Common Prefix: " +
                         findLongestCommonPrefix(strs1));
 
-        // Example 2
-        String[] strs2 = { "dog", "racecar", "car" };
+      
+        // String[] strs2 = { "dog", "racecar", "car" };
 
-        System.out.println(
-                "Longest Common Prefix: " +
-                        findLongestCommonPrefix(strs2));
+        // System.out.println(
+        //         "Longest Common Prefix: " +
+        //                 findLongestCommonPrefix(strs2));
 
-        // Example 3
-        String[] strs3 = { "apple", "app", "application" };
+    
+        // String[] strs3 = { "apple", "app", "application" };
 
-        System.out.println(
-                "Longest Common Prefix: " +
-                        findLongestCommonPrefix(strs3));
+        // System.out.println(
+        //         "Longest Common Prefix: " +
+        //                 findLongestCommonPrefix(strs3));
     }
 }
