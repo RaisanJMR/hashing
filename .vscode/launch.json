@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RevWords",
+            "request": "launch",
+            "mainClass": "RevWords",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "longestCommonPrefix",
             "request": "launch",
             "mainClass": "longestCommonPrefix",
