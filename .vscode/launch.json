@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "intToRoman",
+            "request": "launch",
+            "mainClass": "intToRoman",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
+            "name": "ZigZag",
+            "request": "launch",
+            "mainClass": "ZigZag",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "SubsequenceChecker",
             "request": "launch",
             "mainClass": "SubsequenceChecker",
