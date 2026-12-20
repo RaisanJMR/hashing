@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "AddStrings",
+            "request": "launch",
+            "mainClass": "SP1.AddStrings",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
+            "name": "AddBinary",
+            "request": "launch",
+            "mainClass": "SP1.AddBinary",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "CompareVersionNumbers",
             "request": "launch",
             "mainClass": "CompareVersionNumbers",
