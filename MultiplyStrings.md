@@ -36,9 +36,54 @@ Result array:
 
 Final answer: `"56088"`
 
-### Complexity
+
+## Complexity Analysis
+
+Let:
+- m = length of num1
+- n = length of num2
+
+### Time Complexity: O(m × n)
+
+1. Outer loop executes m times.
+2. Inner loop executes n times for every outer iteration.
+3. Total nested-loop iterations = m × n.
+4. Each iteration performs constant-time operations:
+   - Character access and conversion.
+   - Digit multiplication.
+   - Position calculation.
+   - Carry calculation.
+   - Array access and update.
+
+Therefore, nested loops take O(m × n).
+
+The final StringBuilder traversal takes O(m + n).
+
+Total:
+
+O(m × n) + O(m + n) = O(m × n).
+
+### Space Complexity: O(m + n)
+
+1. Result array requires O(m + n).
+2. StringBuilder requires O(m + n).
+3. Temporary variables require O(1).
+
+Total:
+
+O(m + n) + O(m + n) + O(1)
+= O(m + n).
+
+### Key Observation
+
+Time grows multiplicatively because every digit of num1 is multiplied by every digit of num2.
+
+Space grows additively because the result contains at most m + n digits.
+
+Final:
 - Time: O(m × n)
 - Auxiliary Space: O(m + n)
+
 
 ### Important Concepts
 - Array manipulation
