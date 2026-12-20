@@ -1,3 +1,4 @@
+package SP1;
 public class MergeAlternately {
 
     public String mergeAlternately(String word1, String word2) {

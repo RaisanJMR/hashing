@@ -1,3 +1,4 @@
+package SP1;
 
 public class ZigZag {
 
