@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MultiplyStrings",
+            "request": "launch",
+            "mainClass": "MultiplyStrings",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "intToRoman",
             "request": "launch",
             "mainClass": "intToRoman",
