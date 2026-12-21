@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "TextJustify",
+            "request": "launch",
+            "mainClass": "TextJustify",
+            "projectName": "hashing_43b036fe"
+        },
+        {
+            "type": "java",
             "name": "AddStrings",
             "request": "launch",
             "mainClass": "SP1.AddStrings",
